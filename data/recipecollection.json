@@ -1,0 +1,46 @@
+[
+    {
+        "notes": [],
+        "name": "Pizza",
+        "ingredients": [
+            "flour",
+            "cheese"
+        ],
+        "steps": [
+            "v",
+            "f",
+            "d"
+        ],
+        "cookingTime": 50,
+        "tags": ["SPICY"]
+    },
+    {
+        "notes": [],
+        "name": "Pasta",
+        "ingredients": [
+            "noodles",
+            "meatball"
+        ],
+        "steps": [
+            "a",
+            "b",
+            "d"
+        ],
+        "cookingTime": 60,
+        "tags": ["HIGH_CALORIES"]
+    },
+    {
+        "notes": [],
+        "name": "Sushi",
+        "ingredients": [
+            "Fish",
+            "Rice"
+        ],
+        "steps": [
+            "afb",
+            "gfd"
+        ],
+        "cookingTime": 30,
+        "tags": ["LOW_CALORIES"]
+    }
+]

@@ -1,0 +1,36 @@
+[
+    {
+        "notes": [
+            "Use chicken thigh",
+            "It's better with sambal mayo"
+        ],
+        "name": "Chicken sandwich",
+        "ingredients": [
+            "chicken",
+            "bread"
+        ],
+        "steps": [
+            "Boil chicken in 30 minutes",
+            "Cut tomatoes into slices"
+        ],
+        "cookingTime": 0,
+        "tags": ["SPICY"]
+    },
+    {
+        "notes": [
+            "Don't use raw noodles",
+            "Don't use fresh meatballs"
+        ],
+        "name": "Pasta",
+        "ingredients": [
+            "Meatball",
+            "Noodles"
+        ],
+        "steps": [
+            "Boil noodles in 7 minutes",
+            "Fry meatballs with lots of oil"
+        ],
+        "cookingTime": 0,
+        "tags": ["HIGH_CALORIES"]
+    }
+]
